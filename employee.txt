@@ -1,0 +1,7 @@
+employee.txt
+
+Employee ID : EMP007
+Name : David
+Department : Development
+Location : Kochi
+Experience : 2 Years
